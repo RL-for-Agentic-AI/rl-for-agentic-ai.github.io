@@ -148,7 +148,7 @@
 
     /* People */
     .people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; list-style: none; padding: 0 }
-    .panelists { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 1.5rem }
+    .panelists { grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 1.5rem }
     .person {
       position: relative; display: flex; flex-direction: column; align-items: center; gap: .95rem; height: 100%;
       padding: 1.75rem 1rem 1.5rem; text-align: center; text-decoration: none;
@@ -209,7 +209,7 @@
     @media (max-width: 960px) {
       .hero { grid-template-columns: 1fr }
       .motif { display: none }
-      .panelists { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+      .panelists { grid-template-columns: repeat(3, minmax(0, 1fr)) }
     }
     @media (max-width: 720px) {
       .hero { padding-block: 3rem 3.5rem }
@@ -354,6 +354,12 @@
               <p class="duration"><time datetime="2026-12-07T16:30:00+11:00">4:30 PM</time> – <time datetime="2026-12-07T17:00:00+11:00">5:00 PM AEDT</time></p>
               <p>What can AI agents do reliably today, and where do they still fall short? The panelists will discuss how agents can learn from real-world feedback and how to assess when an agent can act on its own and when it needs human oversight. They will explore how agents could contribute to scientific discovery and affect society more broadly, and offer advice to PhD students and early-career researchers on choosing research directions.</p>
               <ul class="people panelists" aria-label="Panelists">
+                <li>
+                  <a class="person" href="https://jeankossaifi.com/" target="_blank" rel="noopener">
+                    <img src="images/people/kossaifi.jpg" alt="" width="104" height="104" loading="lazy" decoding="async">
+                    <span><strong>Jean Kossaifi</strong></span>
+                  </a>
+                </li>
                 <li>
                   <a class="person" href="https://bkveton.com/" target="_blank" rel="noopener">
                     <img src="images/people/kveton.jpg" alt="" width="104" height="104" loading="lazy" decoding="async">
